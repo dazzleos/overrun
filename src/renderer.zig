@@ -35,7 +35,7 @@ const Uniforms = extern struct {
 /// The fog's picture, as the GPU samples it: smoothly, and clamped at its
 /// edges.
 const fog_config: vc4.texture.Config = .{
-    .type = vc4.Format.a8.textureType(),
+    .format = .a8,
     .width = fog_mod.size,
     .height = fog_mod.size,
     .wrap_s = .clamp,
